@@ -60,7 +60,12 @@
 <body>
   <canvas id="gameCanvas"></canvas>
 
-  <div class="hud">
+  <div class="hud"><div id="introBanner" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;pointer-events:none;z-index:15;">
+  <div style="background:rgba(8,14,28,0.88);border:2px solid #00e699;border-radius:18px;padding:18px 34px;font-size:32px;font-weight:900;letter-spacing:1px;color:#00ff9d;box-shadow:0 0 30px rgba(0,230,153,0.35);">
+    Money Breed
+  </div>
+  </div>
+    
     <div class="panel">
       <div class="stats">
         <div>SPEED: <span id="speedVal">0</span> km/h</div>
